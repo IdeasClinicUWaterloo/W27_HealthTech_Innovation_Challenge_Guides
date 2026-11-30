@@ -43,9 +43,18 @@ Changes in sensory perception can affect how older adults interact with everyday
 The goal is to develop practical and scalable solutions that minimize the negative impact of sensory experiences while supporting comfort, safety, independence, and autonomy. For more information look at [Sensory Perception Subproblem Folder](./Sensory-Perception). 
 
 ---
+## General Design Considerations 
+Referenced from Design Principles to Accommodate Older Adults Table which can be found [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777049/table/T1/) (cited as 1 below):
+- Equity (useful to people with diverse abilities) [1]
+- Flexibility (accommodates a range of preferences and abilities) [1]
+- Simplicity (accessible to people regardless of experience, knowledge base, language skills, and level of concentration) [1]
+- Perceptibility (multiple ways to communicate and perceive information and appeals to various senses) [1]
+- Error recovery (safe to use and minimized hazards and unintentional actions) [1]
+- Low effort (easy to use without strain or fatigue) [1]
+- Accessibility (people of varying body size, posture, or mobility are able to use it) [1]
 
 ## General Resources
-More information on Design Principles to Accommodate Older Adults can be found [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777049/).
+More information on Design Principles to Accommodate Older Adults can be found [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777049/) (cited as 1 above).
 
 Evaluating
 
