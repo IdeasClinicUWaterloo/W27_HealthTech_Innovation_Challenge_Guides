@@ -8,9 +8,10 @@ A more in depth look into the Cognitive Assistance subproblem.
 Consider factors/questions such as: 
 - Use simple, direct, and understandable language and displays [1]
 - Implement simple intuitive steps, information feed, icons/pictorials [1]
-- Give feedback cues for correct action (eg. button clicks or beeps when pressed) [1]
+- Provide feedback to users for correct actions and system operation (eg. clicks, beeps, light indication, messages) [1]
 - How can your solution be inclusive and supportive for the older adult and their community? (eg. family, caretakers)
 - How can your solution promote independence and connection for older adults?
+- Does your solution reduce the cognitive load for older adults? (eg. they do not have to remember everything)
 - What is the priority/main focus of your solution? (eg. comfort, personalization, adaptability, communication, etc.)
 
 ## Focus Areas
