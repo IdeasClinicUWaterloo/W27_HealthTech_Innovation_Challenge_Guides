@@ -8,9 +8,10 @@ Design a scalable hearing technology solution that improves communication, comfo
 Consider factors/questions such as:
 - Adjustable volume and frequency [1]
 - Provide overlapping sensory cues when relaying information traditionally meant to be heard (eg. vibration/light when a cell phone rings) [1]
-- How to approach younger adults for hearing loss prevention/safe listening habits? 
+- How can your solution encourage safe listening habits and hearing loss prevention for younger adults? 
 - Relieving the mental strain of processing sound/speech 
-- Does your solution encourage participation in social events such as public spaces or music events? 
+- Does your solution encourage participation in social events such as public spaces or music events?
+- Can your solution function the same in different environments? (eg. noisy public space)
 - What is the priority/main focus of your solution? (eg. comfort, personalization, adaptability, communication, etc.)
 
 ## Focus Areas
