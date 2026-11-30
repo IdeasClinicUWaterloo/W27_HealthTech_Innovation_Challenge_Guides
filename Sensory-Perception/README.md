@@ -1,10 +1,17 @@
 # Sensory Perception 
+A more in depth look into the Sensory Perception subproblem. 
+
 ## Challenge 
 Develop a practical and scalable solution that minimizes the negative impact of sensory experiences while supporting comfort, safety, independence, and autonomy. 
 
 ### Design Considerations 
-Consider questions such as: 
-- 
+Consider factors/questions such as: 
+- Supplemental sensory cues (eg. textured vs smooth surfaces, audible sounds to reinforce a button has been pressed, to warn of high temperatures) [1]
+- Is your solution accessible to caregivers and older adults?
+- Adaptability of solutions and/or user-adjustable settings and/or accommodates a range of preferences and abilities [1]
+- Communicates necessary information regardless of conditions and expected range of user sensory ability [1]
+- Is the solution compatible with other sensory assistive technology (eg. glasses, hearing aids, walkers, etc.)? [1]
+- What is the priority/main focus of your solution? (eg. comfort, personalization, adaptability, communication, etc.)
 
 ## Focus Areas
 Some sample focus areas you can explore include but are certainly not limited to: 
@@ -25,6 +32,7 @@ Some sample focus areas you can explore include but are certainly not limited to
 - There is an opportunity to develop solutions that assist in recognizing potential sources of sensory discomfort and support and appropriate response. This could include reminders for needs such as drinking, way of identifying changes in the environment, or methods that help individuals communicate discomfort when traditional verbal or written communication is difficult. 
 
 ## Resources
+- [Design Principles to Accommodate Older Adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777049/) (cited as 1 above)
 - [Grove Kit Sensors Information](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Microcontrollers/Sensors%2BComponents/Grove_Kit)
 - [Website Development](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Website_Development)
 - [UI Figma Design](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/UI_Design)
