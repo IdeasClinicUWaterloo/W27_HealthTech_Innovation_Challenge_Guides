@@ -14,11 +14,10 @@ You are encouraged to explore one of these focus areas in depth or develop your 
 ## Sub-Problems
 
 ## Vision
-
-description
+Human vision is an amazing phenomenon that allows people to read instructions, identify objects, navigate spaces, use screens, and safely interact with medical or rehabilitation environments. As people age, they lose their vision due to multiple factors such as the natural and gradual stiffening of the eye lens, reduced pupil size and increased susceptibility to diseases like cataracts, macular degeneration, and glaucoma. 
 
 ### Challenge
-Design ...
+The goal is to design a practical and scalable vision technology solution that improves communication, comfort, or safety for users with vision-related needs. For more information and some supportive resources look at [Vision Subproblem Folder](./Vision). 
 
 ---
 
@@ -31,23 +30,22 @@ The goal is to design a scalable hearing technology solution that improves commu
 ---
 
 ## Cognitive Assistance
-
-description
+Older adults in hospitals, long-term care, and assisted living environments often face challenges that affect their cognitive and emotional well-being. These can include loneliness, reduced social interaction, confusion, memory loss, disorientation, dementia-related symptoms, and hospital-induced delirium. These issues are often worsened by unfamiliar environments, isolation, disrupted routines, poor sleep, reduced mobility, and limited time from staff or volunteers for personalized support. 
 
 ### Challenge
-Design ...
+The goal is to design simple, accessible systems that support older adults in ways that feel comforting, respectful, and easy to use. Solutions should be practical for seniors with limited technology experience and should help caregivers, volunteers, and family members provide more consistent, personalized support. For more information look at [Cognitive Assistance Subproblem Folder](./Cognitive-Assistance).
 
 ---
 ## Sensory Perception
 Changes in sensory perception can affect how older adults interact with everyday environments, objects, food, and other people. These changes may result from normal aging, sensory impairment, cognitive decline, neurological conditions, medications, or other health conditions. While it may not always be possible to restore or correct the underlying sensory change, small adaptations may reduce discomfort and make everyday experiences easier to navigate.
 
 ### Challenge
-The goal is to develop practical and scalable solutions that minimize the negative impact of sensory experiences while supporting comfort, safety, independence, and autonomy. For more information look at [Sensory Perception Folder](./Sensory-Perception). 
+The goal is to develop practical and scalable solutions that minimize the negative impact of sensory experiences while supporting comfort, safety, independence, and autonomy. For more information look at [Sensory Perception Subproblem Folder](./Sensory-Perception). 
 
 ---
 
 ## General Resources
-More information on dosages & exercise sessions can be found [here](https://uofwaterloo.sharepoint.com/:w:/s/tm-eng-engineeringideasclinic/IQArA0hI5YCbSqt7FP6JoynIAf9odyPDElin4Motvgw6fDc?e=elSEjW).
+More information on Design Principles to Accommodate Older Adults can be found [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777049/).
 
 Evaluating
 
