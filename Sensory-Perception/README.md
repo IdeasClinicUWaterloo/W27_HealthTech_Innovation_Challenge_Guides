@@ -9,7 +9,7 @@ Consider factors/questions such as:
 - Supplemental sensory cues (eg. textured vs smooth surfaces, audible sounds to reinforce a button has been pressed, to warn of high temperatures) [1]
 - Is your solution accessible to caregivers and older adults?
 - Adaptability of solutions and/or user-adjustable settings and/or accommodates a range of preferences and abilities [1]
-- Communicates necessary information regardless of conditions and expected range of user sensory ability [1]
+- Communicates necessary information regardless of conditions and expected range of user sensory ability by using other sensory channels (visual, auditory, tactile) [1]
 - Is the solution compatible with other sensory assistive technology (eg. glasses, hearing aids, walkers, etc.)? [1]
 - What is the priority/main focus of your solution? (eg. comfort, personalization, adaptability, communication, etc.)
 
