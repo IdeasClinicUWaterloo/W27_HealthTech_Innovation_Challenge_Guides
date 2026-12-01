@@ -1,5 +1,7 @@
 # Hearing 
-A more in depth look into the Hearing subproblem. 
+Hearing loss, tinnitus, and missed environmental audio cues can significantly reduce quality of life, communication, confidence, and personal safety. Hearing technology solutions that improve communication, comfort, or safety for users with hearing-related needs can help improve quality of life. 
+
+Below is a more in depth look into the Hearing subproblem. 
 
 ## The Challenge 
 Design a scalable hearing technology solution that improves communication, comfort, or safety for users with hearing-related needs. 
