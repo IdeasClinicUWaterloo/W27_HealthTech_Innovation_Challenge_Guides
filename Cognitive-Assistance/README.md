@@ -1,8 +1,10 @@
 # Cognitive Assistance 
-A more in depth look into the Cognitive Assistance subproblem. 
+Older adults in hospitals, long-term care, and assisted living environments often face challenges that affect their cognitive and emotional well-being. These can include loneliness, reduced social interaction, confusion, memory loss, disorientation, dementia-related symptoms, and hospital-induced delirium. These issues are often worsened by unfamiliar environments, isolation, disrupted routines, poor sleep, reduced mobility, and limited time from staff or volunteers for personalized support. 
+
+Below is a more in depth look into the Cognitive Assistance subproblem. 
 
 ## Challenge
-
+Design simple, accessible systems that support older adults in ways that feel comforting, respectful, and easy to use. Solutions should be partical for sensoris with limited technology experience and should help caregivers, volunteers, and family members provide more consistent, personalized support. 
 
 ### Design Considerations
 Consider factors/questions such as: 
