@@ -54,7 +54,11 @@ Referenced from Design Principles to Accommodate Older Adults Table which can be
 - Accessibility (people of varying body size, posture, or mobility are able to use it) [1]
 
 ## General Resources
-More information on Design Principles to Accommodate Older Adults can be found [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777049/) (cited as 1 above).
+- [Design Principles to Accommodate Older Adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777049/) (cited as 1 above)
+- [Introduction Slideshow]()
+- [Judging Rubric]()
 
-Evaluating
-
+### Workshops
+- [Breadboarding with Microcontrollers and Sensors](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Microcontrollers/Microcontroller%20Basics%20Innovation%20Challenge%20Workshop)
+- [Wearables]()
+- [GenAI Assisted Programming]()
