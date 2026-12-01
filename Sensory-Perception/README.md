@@ -1,5 +1,7 @@
 # Sensory Perception 
-A more in depth look into the Sensory Perception subproblem. 
+Changes in sensory perception can affect how older adults interact with everyday environments, objects, food, and other people. These changes may result from normal aging, sensory impairment, cognitive decline, neurological conditions, medications, or other health conditions. While it may not always be possible to restore or correct the underlying sensory change, sall adaptations may reduce discomfort and make everyday experiences easier to navigate. 
+
+Below is a more in depth look into the Sensory Perception subproblem. 
 
 ## Challenge 
 Develop a practical and scalable solution that minimizes the negative impact of sensory experiences while supporting comfort, safety, independence, and autonomy. 
