@@ -1,8 +1,10 @@
 # Vision
-A more in depth look into the Vision subproblem. 
+Human vision is an amazing phenomenon that allows people to read instructions, identify objects, navigate spaces, use screens, and safely interact with medical or rehabilitation environments. As people age, they lose their vision due to multiple factors such as the natural and gradual stiffening of the eye lens, reduced pupil size and increased susceptibility to diseases like cataracts, macular degeneration, and glaucoma. 
+
+Below is a more in depth look into the Vision subproblem. 
 
 ## The Challenge 
-
+Design a practical and scalable vision technology solution that improves communication, comfort, or safety for users for vision-related needs. 
 
 ### Design Considerations
 Consider factors/questions such as: 
