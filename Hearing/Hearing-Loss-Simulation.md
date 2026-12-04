@@ -6,13 +6,13 @@ The demo takes a `.wav`clip of speech (ideally with some background noise) and r
 **This is an approximation, not a clinical simulation**. Real presbycusis involves more than a static frequency-gain curve (loudness recruitment, temporal processing changes, etc.) and the "enhancement" filter is a simplified stand-in for what a real hearing aid's DSP does. It is good for illustrating the concept, not for audiology training or claims about real hearing-aid performance. 
 
 ## How to Setup in Windows 
-1. Download the [Hearing Demo]() zipped file and extract its contents.
+1. Download the [Hearing Demo](https://github.com/IdeasClinicUWaterloo/W27_HealthTech_Innovation_Challenge_Guides/releases/download/v1.0.0/hearing-demo.zip) zipped file and extract its contents.
 2. In the extracted file, navigate to `hearing-demo` and click on the `setup.bat` file (Windows Batch File). This will create a virtual environment in `venv/` and installs everything from `requirements.txt` into it. 
 3. A powershell window will pop up and the required libraries and packages downloading. Once it has finished you can do `Ctrl + click` on `http://127.0.0.1:5000` to get to the site.
 4. To stop the server you can press `Ctrl + C`. 
 
 ## How to Setup in macOS
-1. Download the [Hearing Demo]() zipped files and extract its contents.
+1. Download the [Hearing Demo](https://github.com/IdeasClinicUWaterloo/W27_HealthTech_Innovation_Challenge_Guides/releases/download/v1.0.0/hearing-demo.zip) zipped files and extract its contents.
 2. In the extracted file, navigate to `hearing-demo` and click on the `setup.sh` file (Shell Script File). This will create a virtual environment in `venv/` and installs everything from `requirements.txt` into it.
 3. To run it, go into Terminal and run the following commands:
    ```
