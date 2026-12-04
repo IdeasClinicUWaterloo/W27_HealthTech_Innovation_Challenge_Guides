@@ -31,17 +31,15 @@ The demo takes a `.wav`clip of speech (ideally with some background noise) and r
 5. Click "Play original (no processing)" any time to A/B compare against the untouched source.
 6. Suggested simulation flow: play original audio -> simulate severe loss with enhancement off -> same severe setting with enhancement on, to demo the before/after improvement.
 
-## Choosing the Frequency Levels 
+## Choosing the Frequency Levels and Understanding Other Settings 
 To provide a more realistic simulation with the frequency levels, reference this [chart](https://pmc.ncbi.nlm.nih.gov/articles/PMC4111352/table/table1-1084713810379609/) to get frequency values to represent using the sliders. The last value in the table is 6,000 so you can use that value for the 8 kHz frequency in the audiogram. The paper from where the chart above is found can be found [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC4111352/). 
 
 The vertical bar in the audiogram is what you can use to pull down to adjust values using your mouse however it does not reflect the value on the y-axis, the number above (eg. -10 dB) and the points connected with the line represent the y-axis hearing loss (dB) value. 
 
-Simulate hearing loss (apply the audiogram above)
-
-Enable enhancement filter (noise reduction) - gets rid of background noise 
-
-Enable Nonlinear Frequency Compression (NFC) - mimics hearing aid but relocating sound in a frequency band that is not audible with that level of hearing loss into an narrower audible band. 
-
-Cut off frequency - looking at the graph where the steepest slope is (steepest decline) estimate halfway between those frequencies to set it and it is connected to the Top of the affected band. 
-
-Amount - compression rate - keep between 1-4 the smaller it is the more someone can hear the bigger it is the more compressed the sound gets. not great for severe hearing loss. 
+Below are the remaining inputs/settings: 
+- **Simulate hearing loss (apply the audiogram above)** - check to hear the audio with simulated hearing loss 
+- **Enable enhancement filter (noise reduction)** - gets rid of background noise and/or quieter constant noises 
+- **Enable Nonlinear Frequency Compression (NFC)** - mimics hearing aid but relocating sound in a frequency band that is not audible with that level of hearing loss into an narrower band that is audible
+- **Cut off frequency** - you can set this by looking at the graph where the steepest slope is (steepest decline) and estimating halfway between those frequencies to find the cutoff frequency
+- **Top of affected band** - connected to the cutoff frequency and adjusts accordingly 
+- **Amount** - changes the compression rate. It should be kept between the values of 1-4 and the smaller it is the bigger range of frequency someone can hear and the larger it is the more compressed the sound gets and starts to sound the same. Thus, it not great for severe hearing loss. This is because of the formula where frequency_out = frequency_cutoff + ((frequency_in - frequency_cutoff)/compression_rate). Meaning the greater compression_rate is the less is added to the frequency_cutoff so different values of frequency_in do not produce very different frequency_out values so everything starts to sound the same. 
