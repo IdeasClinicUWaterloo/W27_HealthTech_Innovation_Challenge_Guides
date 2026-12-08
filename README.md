@@ -1,7 +1,16 @@
 # Welcome to the 2027 Health Tech Innovation Challenge!
 Created by: Engineering IDEAs Clinic Co-op Students
+## Table of Contents
+
+
+
 ## Quick Links
-[Resources](./W26_Resources.md), [Team Contract](https://docs.google.com/document/d/1aabVZP8zFsx5ySJawXSJsXq-EnOVudyL/edit?usp=sharing&ouid=110563983100333644141&rtpof=true&sd=true), [Student Design Process Guide](https://drive.google.com/file/d/1rEKoyr5Izt50SrxQS8AT1OK6p92-6ZEj/view?usp=sharing), [Opening Presentation](https://drive.google.com/file/d/1LNfvCNeEo5aD1Z9B3HVwLKVsq9k1Kljs/view?usp=drive_link), [Student Presentation Template](https://docs.google.com/presentation/d/1_Zxe2LLO64XQ_dKbil0E658EaouzpNkK/edit?usp=sharing&ouid=110563983100333644141&rtpof=true&sd=true), [Judging Rubric](https://drive.google.com/file/d/1iT8FT4ThAmk5mOFHxsF8cIwCkgrA4-r9/view?usp=sharing), [Presentation Schedule](https://drive.google.com/file/d/1OzMM8RIVWSep1UUjF7kPsEhzsc4EOLah/view?usp=sharing)
+- [Introduction Slideshow]()
+- [Judging Rubric]()
+- [Schedule]()
+- [Team Contract](https://docs.google.com/document/d/1aabVZP8zFsx5ySJawXSJsXq-EnOVudyL/edit?usp=sharing&ouid=110563983100333644141&rtpof=true&sd=true)
+- [Student Design Process Guide](https://drive.google.com/file/d/1rEKoyr5Izt50SrxQS8AT1OK6p92-6ZEj/view?usp=sharing)
+- [Student Presentation Template](https://docs.google.com/presentation/d/1_Zxe2LLO64XQ_dKbil0E658EaouzpNkK/edit?usp=sharing&ouid=110563983100333644141&rtpof=true&sd=true), 
 
 # Health Innovation Challenge:​ Age Related Sensory Changes​
 The Winter 2027 challenge is focused on Age Related Sensory Changes, where participants will be investigating and ideating solutions that elderly users can incorporate in their lives to relieve sensory-related stress and challenges. Specific subsections of the challenge include Vision Loss, Hearing Loss, Cognitive Assistance, and Minimizing Impacts of Sensory Experience. Students are encouraged to develop practical and scalable solutions that minimize the negative impact of sensory experiences while supporting comfort, safety, independence, and autonomy.
@@ -43,7 +52,36 @@ Changes in sensory perception can affect how older adults interact with everyday
 The goal is to develop practical and scalable solutions that minimize the negative impact of sensory experiences while supporting comfort, safety, independence, and autonomy. For more information look at [Sensory Perception Subproblem Folder](./Sensory-Perception). 
 
 ---
+## General Resources
+
+Below are some resources you may find useful for research and for developing your solution. Subproblem areas may list additional resources useful to that area. The IDEAs Clinic also has a [Tech Resources page](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main), which may have information or resources useful for your solution.
+
+- [Design Principles to Accommodate Older Adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777049/) (cited as 1 above)
+
+You may use other tools and resources when they are appropriate for your solution. Reference external data, libraries, and research clearly in your final documentation.
+
+## Logistical Resources
+
+- [Introduction Slideshow]()
+- [Judging Rubric]()
+- [Schedule]()
+
+### Workshops
+
+The following workshops will be run on day 2, from 9:00-10:30 AM. Choose a workshop to do ahead of time and arrive before 9 AM with the workshop requirements installed/ready on your device.
+
+| Workshop | Description | Requirements |
+| --- | --- | --- |
+| [Sense the World](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Microcontrollers/Microcontroller%20Basics%20Innovation%20Challenge%20Workshop) | ADD DESCRIPTION | Arduino IDE (?) |
+| [Wearable Technology](ADD LINK) | ADD DESCRIPTION | ADD REQUIREMENTS?? |
+| [GenAI Assisted Programming](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/vibe_coding) | Learn the basics of programming, problem analysis, and program design. Then learn how to develop your designed programs with the assistance of Generative AI. | - GitHub Account
+ - VS Code (install Python extentions)
+ - Arduino IDE |
+| [Age Related Sensory Changes](ADD LINK) | ADD DESCRIPTION | ADD REQUIREMENTS?? |
+
+
 ## General Design Considerations 
+
 Referenced from Design Principles to Accommodate Older Adults Table which can be found [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777049/table/T1/) (cited as 1 below):
 - Equity (useful to people with diverse abilities) [1]
 - Flexibility (accommodates a range of preferences and abilities) [1]
@@ -53,13 +91,34 @@ Referenced from Design Principles to Accommodate Older Adults Table which can be
 - Low effort (easy to use without strain or fatigue) [1]
 - Accessibility (people of varying body size, posture, or mobility are able to use it) [1]
 
-## General Resources
-- [Design Principles to Accommodate Older Adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777049/) (cited as 1 above)
-- [Introduction Slideshow]()
-- [Judging Rubric]()
+## Development Approach
 
-### Workshops
-- [Part 1: Breadboarding with Microcontrollers and Sensors](https://github.com/IdeasClinicUWaterloo/TechResources/blob/main/Microcontrollers/Microcontroller%20Basics%20Innovation%20Challenge%20Workshop/README.md)
-- [Part 2: Breadboarding with Microcontrollers and Sensors](https://github.com/IdeasClinicUWaterloo/TechResources/blob/main/Microcontrollers/Sensors%20and%20Datasheets%20Innovation%20Challenge%20Workshop/README.md)
-- [Wearables]()
-- [GenAI Assisted Programming]()
+1. Choose one clear operational problem.
+2. Run or inspect the supplied example before changing it.
+3. Build the smallest complete version of your idea.
+4. Add validation and handle a few meaningful edge cases.
+5. Test the same inputs before and after each change.
+6. Add one distinctive feature if time allows.
+7. Prepare a short demonstration and explain your trade-offs.
+
+A reliable, understandable prototype is stronger than several unfinished features.
+
+Groups are allowed to use GenAI in the development of their solution, but must submit a disclosure of how it was used.
+
+## Submission & Presentation !!! CHECK TIMINGS WITH NANCY !!!
+
+Teams will give a short presentation of about 7 minutes. Include:
+
+- the problem you chose and who it affects
+- how your solution works
+- the prototype, simulation, dashboard, or hardware demonstration
+- the constraints and edge cases you considered
+- the result you achieved
+- what you would improve with more time
+
+Your presentation may include code, a dashboard, a simulation, a hardware and software demonstration, a design with partial implementation, or a combination of these. 
+
+After presentation, you will have 3 minutes for Q&A with the judges.
+
+You will also need to submit your presentation (only one member per group needs to submit), including the name and description of your solution, your presentation slides, and a video of a demonstration (if you have one). If you use GenAI in any stage of your project, you must submit an AI disclosure with your submission. Disclosures should be made using https://aidframework.org/.
+
