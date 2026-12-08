@@ -19,7 +19,21 @@ Consider factors/questions such as:
 ## Focus Areas
 Some sample focus areas you can explore but are certainly not limited to: 
 
-(insert branches here)
+**Loneliness and Social Connection**
+- Older adults in care settings commonly experience loneliness and social isolation which can negatively affect mood, motivation and overall quality of life. Older adults may be experiencing separation from family, reduced independence, limited mobility, and fewer opportunities for meaningful conversation. Staff and volunteers want to provide social support but may not have enough time or information to make interactions feel personal and engaging.
+- There is an opportunity to develop systems that help older adults feel more socially connected, emotionally supported, and meaningfully engaged in daily life. The systems should encourage conversation, routine interaction, and enjoyable activities without being intimidating or overly complex.
+
+**Dementia, Confusion, and Cognitive Support**
+- Older adults with dementia, memory impairment, confusion, or delirium may struggle with orientation, communication, routine, and emotional regulation. Additionally, unfamiliar care environments can increase distress and disorientation, especially when patients are unfamiliar with what is around them (time, place, schedule, people). Early signs of worsening confusion or delirium may also be subtle and difficult for busy staff to notice consistently.
+- There is an opportunity to design a system that helps older adults stay oriented, supported, and mentally engaged while helping caregivers recognize early signs of cognitive deterioration. The systems should be calming, easy to understand, and designed for people with limited comfort using modern technology.
+
+**Dementia Related Sensory Changes**
+- Dementia can affect not only memory and thinking, but also how the brain processes and interprets sensory information. In some cases, the brain has difficulty interpreting information it receives from functioning sensory organs. For example, people with dementia may become more sensitive to sound or have difficulty filtering out background noise, making busy environments overwhelming. Changes in touch, balance, taste, and smell can also occur, including reduced or oversensitive smell, altered food preference, and even experiencing smells that are not actually present. Everyday activities, communications, navigation, comfort, and safety can be more difficult as dementia and normal age-related sensory decline can happen at the same time.
+- There is an opportunity to design a system that helps older adults mitigate, adapt, and overcome sensory dementia related discomforts while supporting communication, navigation, daily activities, comfort, and safety. The systems should be simple, familiar, and easy to understand without adding unnecessary stimulation. 
+
+**Communication and Unrecognized Need**
+- Dementia can make it harder for a person to recognize a problem, understand what is causing discomfort, or communicate what they need. Sensory changes can make it this even more difficult because they may experience something different without being able to explain why. For example, loud background noise may cause them to become overwhelmed or angry, while visual misperceptions may cause a normal object or environment to appear frightening or confusing.
+- There is an opportunity to design a system that assists with difficulties with memory, planning, and problem solving as dementia progresses. The system should be simple, familiar, and easy to understand and use as everyday problems can become harder without immediately knowing the underlying need. 
 
 ## Resources
 - [Design Principles to Accommodate Older Adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC4777049/) (cited as 1 above)
