@@ -59,6 +59,7 @@ Referenced from Design Principles to Accommodate Older Adults Table which can be
 - [Judging Rubric]()
 
 ### Workshops
-- [Breadboarding with Microcontrollers and Sensors](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Microcontrollers/Microcontroller%20Basics%20Innovation%20Challenge%20Workshop)
+- [Part 1: Breadboarding with Microcontrollers and Sensors](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Microcontrollers/Microcontroller%20Basics%20Innovation%20Challenge%20Workshop)
+- [Part 2: Breadboarding with Microcontrollers and Sensors](https://github.com/IdeasClinicUWaterloo/TechResources/blob/main/Microcontrollers/Sensors%20and%20Datasheets%20Innovation%20Challenge%20Workshop/README.md)
 - [Wearables]()
 - [GenAI Assisted Programming]()
