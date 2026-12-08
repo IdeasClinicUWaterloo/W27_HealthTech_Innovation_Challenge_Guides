@@ -74,9 +74,7 @@ The following workshops will be run on day 2, from 9:00-10:30 AM. Choose a works
 | --- | --- | --- |
 | [Sense the World](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Microcontrollers/Microcontroller%20Basics%20Innovation%20Challenge%20Workshop) | ADD DESCRIPTION | Arduino IDE (?) |
 | [Wearable Technology](ADD LINK) | ADD DESCRIPTION | ADD REQUIREMENTS?? |
-| [GenAI Assisted Programming](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/vibe_coding) | Learn the basics of programming, problem analysis, and program design. Then learn how to develop your designed programs with the assistance of Generative AI. | - GitHub Account
- - VS Code (install Python extentions)
- - Arduino IDE |
+| [GenAI Assisted Programming](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/vibe_coding) | Learn the basics of programming, problem analysis, and program design. Then learn how to develop your designed programs with the assistance of Generative AI. | <ul><li>GitHub Account</li><li>VS Code (install Python extentions)</li><li>Arduino IDE</li></ul> |
 | [Age Related Sensory Changes](ADD LINK) | ADD DESCRIPTION | ADD REQUIREMENTS?? |
 
 
