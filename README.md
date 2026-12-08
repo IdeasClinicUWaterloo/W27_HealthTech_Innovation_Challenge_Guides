@@ -38,6 +38,8 @@ You are encouraged to explore one of these focus areas in depth or develop your 
 ## Vision
 Human vision is an amazing phenomenon that allows people to read instructions, identify objects, navigate spaces, use screens, and safely interact with medical or rehabilitation environments. As people age, they lose their vision due to multiple factors such as the natural and gradual stiffening of the eye lens, reduced pupil size and increased susceptibility to diseases like cataracts, macular degeneration, and glaucoma. 
 
+![PLACEHOLDER](./PLACEHOLDER.png)
+
 ### Challenge
 The goal is to design a practical and scalable vision technology solution that improves communication, comfort, or safety for users with vision-related needs. For more information and some supportive resources look at [Vision Subproblem Folder](./Vision). 
 
@@ -45,6 +47,8 @@ The goal is to design a practical and scalable vision technology solution that i
 
 ## Hearing
 Hearing loss, tinnitus, and missed environmental audio cues can significantly reduce quality of life, communication confidence, and personal safety. Hearing technology solutions that improve communication, comfort, or safety for users with hearing-related needs can help improve quality of life. 
+
+![PLACEHOLDER](./PLACEHOLDER.png)
 
 ### Challenge
 The goal is to design a scalable hearing technology solution that improves communication, comfort, or safety for users with hearing-related needs. For more information and a hearing loss simulation to gain a better perspective on hearing loss look at [Hearing Subproblem Folder](./Hearing).
@@ -54,12 +58,16 @@ The goal is to design a scalable hearing technology solution that improves commu
 ## Cognitive Assistance
 Older adults in hospitals, long-term care, and assisted living environments often face challenges that affect their cognitive and emotional well-being. These can include loneliness, reduced social interaction, confusion, memory loss, disorientation, dementia-related symptoms, and hospital-induced delirium. These issues are often worsened by unfamiliar environments, isolation, disrupted routines, poor sleep, reduced mobility, and limited time from staff or volunteers for personalized support. 
 
+![PLACEHOLDER](./PLACEHOLDER.png)
+
 ### Challenge
 The goal is to design simple, accessible systems that support older adults in ways that feel comforting, respectful, and easy to use. Solutions should be practical for seniors with limited technology experience and should help caregivers, volunteers, and family members provide more consistent, personalized support. For more information look at [Cognitive Assistance Subproblem Folder](./Cognitive-Assistance).
 
 ---
 ## Sensory Perception
 Changes in sensory perception can affect how older adults interact with everyday environments, objects, food, and other people. These changes may result from normal aging, sensory impairment, cognitive decline, neurological conditions, medications, or other health conditions. While it may not always be possible to restore or correct the underlying sensory change, small adaptations may reduce discomfort and make everyday experiences easier to navigate.
+
+![PLACEHOLDER](./PLACEHOLDER.png)
 
 ### Challenge
 The goal is to develop practical and scalable solutions that minimize the negative impact of sensory experiences while supporting comfort, safety, independence, and autonomy. For more information look at [Sensory Perception Subproblem Folder](./Sensory-Perception). 
