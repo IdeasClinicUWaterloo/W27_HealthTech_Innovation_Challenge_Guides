@@ -2,7 +2,20 @@
 Created by: Engineering IDEAs Clinic Co-op Students
 ## Table of Contents
 
-
+- [Quick Links](#quick-links)
+- [Health Innovation Challenge: Age Related Sensory Changes](#health-innovation-challenge-age-related-sensory-changes)
+- [Your Mission](#your-mission)
+- [Sub-Problems](#sub-problems)
+  - [Vision](#vision)
+  - [Hearing](#hearing)
+  - [Cognitive Assistance](#cognitive-assistance)
+  - [Sensory Perception](#sensory-perception)
+- [General Resources](#general-resources)
+- [Logistical Resources](#logistical-resources)
+- [Workshops](#workshops)
+- [General Design Considerations](#general-design-considerations)
+- [Development Approach](#development-approach)
+- [Submission & Presentation](#submission--presentation)
 
 ## Quick Links
 - [Introduction Slideshow]()
