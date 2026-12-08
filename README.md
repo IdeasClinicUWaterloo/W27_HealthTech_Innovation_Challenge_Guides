@@ -19,8 +19,8 @@ Created by: Engineering IDEAs Clinic Co-op Students
 
 ## Quick Links
 - [Introduction Slideshow]()
-- [Judging Rubric]()
-- [Schedule]()
+- [Judging Rubric](./Logistical-Resources/Judging-Criteria.md)
+- [Schedule](./Logistical-Resources/Schedule.md)
 - [Team Contract](https://docs.google.com/document/d/1aabVZP8zFsx5ySJawXSJsXq-EnOVudyL/edit?usp=sharing&ouid=110563983100333644141&rtpof=true&sd=true)
 - [Student Design Process Guide](https://drive.google.com/file/d/1rEKoyr5Izt50SrxQS8AT1OK6p92-6ZEj/view?usp=sharing)
 - [Student Presentation Template](https://docs.google.com/presentation/d/1_Zxe2LLO64XQ_dKbil0E658EaouzpNkK/edit?usp=sharing&ouid=110563983100333644141&rtpof=true&sd=true), 
@@ -84,8 +84,8 @@ You may use other tools and resources when they are appropriate for your solutio
 ## Logistical Resources
 
 - [Introduction Slideshow]()
-- [Judging Rubric]()
-- [Schedule]()
+- [Judging Rubric](./Logistical-Resources/Judging-Criteria.md)
+- [Schedule](./Logistical-Resources/Schedule.md)
 
 ### Workshops
 
