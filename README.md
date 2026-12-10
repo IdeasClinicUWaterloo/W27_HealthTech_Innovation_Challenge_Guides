@@ -38,7 +38,7 @@ You are encouraged to explore one of these focus areas in depth or develop your 
 ## Vision
 Human vision is an amazing phenomenon that allows people to read instructions, identify objects, navigate spaces, use screens, and safely interact with medical or rehabilitation environments. As people age, they lose their vision due to multiple factors such as the natural and gradual stiffening of the eye lens, reduced pupil size and increased susceptibility to diseases like cataracts, macular degeneration, and glaucoma. 
 
-![PLACEHOLDER](./PLACEHOLDER.png)
+![Vision Subproblem Image (sourced from https://www.aoa.org/healthy-eyes/eye-health-for-life/senior-vision)](Images/Vision-Subproblem.jpg)
 
 ### Challenge
 The goal is to design a practical and scalable vision technology solution that improves communication, comfort, or safety for users with vision-related needs. For more information and some supportive resources look at [Vision Subproblem Folder](./Vision). 
@@ -48,7 +48,7 @@ The goal is to design a practical and scalable vision technology solution that i
 ## Hearing
 Hearing loss, tinnitus, and missed environmental audio cues can significantly reduce quality of life, communication confidence, and personal safety. Hearing technology solutions that improve communication, comfort, or safety for users with hearing-related needs can help improve quality of life. 
 
-![PLACEHOLDER](./PLACEHOLDER.png)
+![Hearing Subproblem Image (sourced from https://affordable-hearingllc.com/hearing-loss-a-common-problem-for-older-adults/)](Images/Hearing-Subproblem.jpg)
 
 ### Challenge
 The goal is to design a scalable hearing technology solution that improves communication, comfort, or safety for users with hearing-related needs. For more information and a hearing loss simulation to gain a better perspective on hearing loss look at [Hearing Subproblem Folder](./Hearing).
@@ -58,7 +58,7 @@ The goal is to design a scalable hearing technology solution that improves commu
 ## Cognitive Assistance
 Older adults in hospitals, long-term care, and assisted living environments often face challenges that affect their cognitive and emotional well-being. These can include loneliness, reduced social interaction, confusion, memory loss, disorientation, dementia-related symptoms, and hospital-induced delirium. These issues are often worsened by unfamiliar environments, isolation, disrupted routines, poor sleep, reduced mobility, and limited time from staff or volunteers for personalized support. 
 
-![PLACEHOLDER](./PLACEHOLDER.png)
+![Cognitive Assistance Subproblem Image (sourced from https://keystone.health/cognitive-exercises-for-seniors)](Cognitive-Assistance-Subproblem.jpg)
 
 ### Challenge
 The goal is to design simple, accessible systems that support older adults in ways that feel comforting, respectful, and easy to use. Solutions should be practical for seniors with limited technology experience and should help caregivers, volunteers, and family members provide more consistent, personalized support. For more information look at [Cognitive Assistance Subproblem Folder](./Cognitive-Assistance).
@@ -67,7 +67,7 @@ The goal is to design simple, accessible systems that support older adults in wa
 ## Sensory Perception
 Changes in sensory perception can affect how older adults interact with everyday environments, objects, food, and other people. These changes may result from normal aging, sensory impairment, cognitive decline, neurological conditions, medications, or other health conditions. While it may not always be possible to restore or correct the underlying sensory change, small adaptations may reduce discomfort and make everyday experiences easier to navigate.
 
-![PLACEHOLDER](./PLACEHOLDER.png)
+![Sensory Perception Subproblem Image (sourced from https://www.homecareassistancephiladelphia.com/visuoperceptual-difficulties-caused-by-dementia/)](Images/Sensory-Perception-Subproblem.jpg)
 
 ### Challenge
 The goal is to develop practical and scalable solutions that minimize the negative impact of sensory experiences while supporting comfort, safety, independence, and autonomy. For more information look at [Sensory Perception Subproblem Folder](./Sensory-Perception). 
@@ -94,7 +94,7 @@ The following workshops will be run on day 2, from 9:00-10:30 AM. Choose a works
 | Workshop | Description | Requirements |
 | --- | --- | --- |
 | [Breadboarding with Microcontrollers and Sensors Part 1](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Microcontrollers/Microcontroller%20Basics%20Innovation%20Challenge%20Workshop) | An introduction to microcontrollers and building simple circuits. | Arduino IDE or VS Code and PlatformIO setup before (see Software Setup page in workshop) |
-| [Breadboarding with Microcontrollers and Sensors Part 2](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Microcontrollers/Sensors%20and%20Datasheets%20Innovation%20Challenge%20Workshop) | An introduction on using sensors and reading their datasheets | Arduino IDE or VS Code (set up from previous workshop part) |
+| [Breadboarding with Microcontrollers and Sensors Part 2](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Microcontrollers/Sensors%20and%20Datasheets%20Innovation%20Challenge%20Workshop) | An introduction on using sensors and reading their datasheets. | Arduino IDE or VS Code (set up from previous workshop part) |
 | [Wearable Technology](ADD LINK) | ADD DESCRIPTION | ADD REQUIREMENTS?? |
 | [GenAI Assisted Programming](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/vibe_coding) | Learn the basics of programming, problem analysis, and program design. Then learn how to develop your designed programs with the assistance of Generative AI. | <ul><li>GitHub Account</li><li>VS Code (install Python extentions)</li><li>Arduino IDE</li></ul> |
 | [Age Related Sensory Changes](ADD LINK) | ADD DESCRIPTION | ADD REQUIREMENTS?? |
