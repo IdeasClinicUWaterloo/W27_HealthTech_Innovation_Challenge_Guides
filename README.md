@@ -94,7 +94,7 @@ The following workshops will be run on day 2, from 9:00-10:30 AM. Choose a works
 | Workshop | Description | Requirements |
 | --- | --- | --- |
 | [Breadboarding with Microcontrollers and Sensors Part 1](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Microcontrollers/Microcontroller%20Basics%20Innovation%20Challenge%20Workshop) | An introduction to microcontrollers and building simple circuits. | Arduino IDE or VS Code and PlatformIO setup before (see Software Setup page in workshop) |
-| [Breadboarding with Microcontrollers and Sensors Part 2](https://github.com/IdeasClinicUWaterloo/TechResources/blob/main/Microcontrollers/Sensors%20and%20Datasheets%20Innovation%20Challenge%20Workshop/README.md) | An introduction on using sensors and reading their datasheets | Arduino IDE or VS Code (set up from previous workshop part) |
+| [Breadboarding with Microcontrollers and Sensors Part 2](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/Microcontrollers/Sensors%20and%20Datasheets%20Innovation%20Challenge%20Workshop) | An introduction on using sensors and reading their datasheets | Arduino IDE or VS Code (set up from previous workshop part) |
 | [Wearable Technology](ADD LINK) | ADD DESCRIPTION | ADD REQUIREMENTS?? |
 | [GenAI Assisted Programming](https://github.com/IdeasClinicUWaterloo/TechResources/tree/main/vibe_coding) | Learn the basics of programming, problem analysis, and program design. Then learn how to develop your designed programs with the assistance of Generative AI. | <ul><li>GitHub Account</li><li>VS Code (install Python extentions)</li><li>Arduino IDE</li></ul> |
 | [Age Related Sensory Changes](ADD LINK) | ADD DESCRIPTION | ADD REQUIREMENTS?? |
